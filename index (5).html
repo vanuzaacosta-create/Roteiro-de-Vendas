@@ -1,0 +1,1864 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<title>Roteiro de Vendas e Precificação · WeHelpU Teacher</title>
+<meta name="description" content="Método completo de vendas e precificação para professoras de inglês particular. Roteiro de WhatsApp, aula teste, pitch e calculadora interativa." />
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT,WONK@9..144,400;9..144,500;9..144,700;9..144,900&family=Nunito:wght@400;600;700;800;900&family=Caveat:wght@400;700&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --cream:#f5ecd9;
+  --cream-2:#fbf4e2;
+  --ink:#1d1d1d;
+  --ink-soft:#3a3a3a;
+  --ink-faint:#6a6a6a;
+  --teal:#0fb4c0;
+  --teal-dark:#0a8e98;
+  --teal-light:#a9e6eb;
+  --yellow:#ffd454;
+  --yellow-soft:#ffe89a;
+  --coral:#ec6b56;
+  --coral-soft:#f7a99a;
+  --mint:#cbe9c4;
+  --pink:#f6c5d0;
+  --paper:#fffaeb;
+  --whatsapp-bg:#dcf8c6;
+  --shadow: 4px 4px 0 rgba(29,29,29,.92);
+  --shadow-sm: 2px 2px 0 rgba(29,29,29,.92);
+}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{
+  font-family:'Nunito',system-ui,sans-serif;
+  background:var(--cream);
+  color:var(--ink);
+  line-height:1.55;
+  font-size:17px;
+  overflow-x:hidden;
+  position:relative;
+}
+body::before{
+  content:"";position:fixed;inset:0;pointer-events:none;
+  background-image:
+    radial-gradient(rgba(29,29,29,.04) 1px, transparent 1px),
+    radial-gradient(rgba(29,29,29,.025) 1px, transparent 1px);
+  background-size: 22px 22px, 44px 44px;
+  background-position: 0 0, 11px 11px;
+  z-index:1;mix-blend-mode:multiply;
+}
+main, header, footer{position:relative;z-index:2}
+img{max-width:100%;display:block}
+a{color:inherit}
+
+.container{max-width:1180px;margin:0 auto;padding:0 24px}
+.container--narrow{max-width:900px}
+
+.display{
+  font-family:'Fraunces',Georgia,serif;font-weight:700;
+  font-variation-settings: "SOFT" 50, "WONK" 1;
+  line-height:1.04;letter-spacing:-0.02em;
+}
+.script{font-family:'Caveat',cursive;font-weight:700}
+h1{font-size:clamp(2.2rem,5vw,3.8rem)}
+h2{font-size:clamp(1.8rem,4vw,2.8rem)}
+h3{font-size:clamp(1.3rem,2.2vw,1.7rem)}
+
+/* ============ TOP HEADER ============ */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:var(--ink);
+  color:var(--cream);
+  border-bottom:2.5px solid var(--ink);
+  box-shadow:0 4px 0 rgba(29,29,29,.15);
+}
+.site-header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  padding:14px 24px;max-width:1280px;margin:0 auto;
+  gap:24px;
+}
+.brand{display:flex;align-items:center;gap:12px;flex-shrink:0}
+.brand-mark{
+  width:38px;height:38px;border-radius:10px;background:var(--teal);
+  display:flex;align-items:center;justify-content:center;
+  color:white;font-family:'Fraunces',serif;font-weight:900;font-size:20px;
+  box-shadow:var(--shadow-sm);
+  transform:rotate(-4deg);
+}
+.brand-text{display:flex;flex-direction:column;line-height:1.05}
+.brand-name{font-family:'Fraunces',serif;font-weight:800;font-size:1.08rem;letter-spacing:-.01em}
+.brand-sub{font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;opacity:.6;font-weight:700}
+
+.site-nav{
+  display:flex;gap:6px;overflow-x:auto;
+  scrollbar-width:none;
+  -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 16px, #000 calc(100% - 16px), transparent 100%);
+  mask-image: linear-gradient(90deg, transparent 0, #000 16px, #000 calc(100% - 16px), transparent 100%);
+}
+.site-nav::-webkit-scrollbar{display:none}
+.site-nav a{
+  display:inline-flex;align-items:center;gap:6px;
+  padding:8px 14px;border-radius:999px;
+  background:rgba(255,255,255,.06);
+  color:var(--cream);
+  font-size:.85rem;font-weight:700;
+  text-decoration:none;white-space:nowrap;
+  border:1.5px solid transparent;
+  transition: background .15s, border-color .15s, transform .15s;
+}
+.site-nav a:hover{background:rgba(255,255,255,.13);border-color:rgba(255,255,255,.2)}
+.site-nav a .num{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:18px;height:18px;border-radius:50%;
+  background:var(--yellow);color:var(--ink);
+  font-size:.7rem;font-weight:900;
+}
+
+/* ============ HERO ============ */
+.hero{padding:64px 0 56px;text-align:center;position:relative}
+.hero .eyebrow{
+  display:inline-flex;align-items:center;gap:10px;
+  background:var(--paper);color:var(--ink);
+  padding:8px 16px;border-radius:999px;
+  font-size:13px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;
+  border:2px solid var(--ink);
+  box-shadow:var(--shadow-sm);
+  margin-bottom:24px;
+}
+.hero .eyebrow::before{
+  content:"";width:8px;height:8px;border-radius:50%;background:var(--coral);
+}
+.hero h1{max-width:18ch;margin:0 auto 18px}
+.hero h1 .hl{position:relative;display:inline-block}
+.hero h1 .hl::after{
+  content:"";position:absolute;left:-4px;right:-4px;bottom:8px;height:14px;
+  background:var(--yellow);z-index:-1;transform:skew(-6deg);
+}
+.hero p.intro{
+  font-size:1.15rem;color:var(--ink-soft);max-width:62ch;margin:0 auto 28px;line-height:1.55;
+}
+.hero-meta{
+  display:flex;flex-wrap:wrap;justify-content:center;gap:12px;
+  font-size:.9rem;font-weight:700;
+}
+.hero-meta span{
+  display:inline-flex;align-items:center;gap:8px;
+  padding:8px 14px;background:var(--paper);border:1.5px solid var(--ink);border-radius:999px;
+  box-shadow:var(--shadow-sm);
+}
+.hero-meta .dot{width:8px;height:8px;border-radius:50%;background:var(--teal)}
+.hero-meta .dot--y{background:var(--yellow)}
+.hero-meta .dot--c{background:var(--coral)}
+.hero-meta .dot--m{background:var(--mint);border:1px solid var(--ink)}
+
+/* ============ Section base ============ */
+section{padding:72px 0;position:relative}
+.section-header{margin-bottom:48px;max-width:760px}
+.section-header.center{margin-left:auto;margin-right:auto;text-align:center}
+.section-eyebrow{
+  display:inline-flex;align-items:center;gap:10px;
+  font-family:'Caveat',cursive;font-weight:700;
+  font-size:1.5rem;color:var(--coral);
+  transform:rotate(-2deg);margin-bottom:6px;
+}
+.section-eyebrow .module-pill{
+  font-family:'Nunito',sans-serif;font-size:.7rem;font-weight:900;
+  background:var(--ink);color:var(--cream);
+  padding:4px 10px;border-radius:999px;
+  letter-spacing:.08em;text-transform:uppercase;
+  transform:rotate(2deg);
+}
+.section-intro{font-size:1.08rem;color:var(--ink-soft);margin-top:14px;max-width:60ch}
+
+/* ============ Module: Filosofia ============ */
+.philosophy{
+  background:var(--ink);color:var(--cream);
+  padding:100px 0;position:relative;
+}
+.philosophy::before, .philosophy::after{
+  content:"";position:absolute;left:0;right:0;height:24px;
+  background-image: radial-gradient(circle at 12px 0, var(--cream) 12px, transparent 13px);
+  background-size:24px 24px;background-repeat:repeat-x;
+}
+.philosophy::before{top:-1px}
+.philosophy::after{bottom:-1px;transform:scaleY(-1)}
+.philosophy .section-eyebrow{color:var(--yellow)}
+.philosophy .section-eyebrow .module-pill{background:var(--cream);color:var(--ink)}
+.philo-card{
+  max-width:780px;margin:0 auto;text-align:center;
+  padding:48px 32px;
+}
+.philo-quote{
+  font-family:'Fraunces',serif;
+  font-size:clamp(1.6rem,3.2vw,2.4rem);
+  font-weight:600;font-style:italic;
+  line-height:1.25;
+  margin-bottom:32px;
+  color:var(--cream);
+}
+.philo-quote .mark{
+  font-size:3rem;color:var(--yellow);line-height:0;
+  display:inline-block;vertical-align:-12px;margin-right:6px;
+}
+.philo-arrow{
+  font-family:'Caveat',cursive;font-size:2rem;color:var(--yellow);
+  display:inline-block;transform:rotate(-4deg);margin:12px 0;
+}
+.philo-conclusion{
+  display:inline-block;
+  background:var(--yellow);color:var(--ink);
+  padding:18px 28px;
+  border-radius:14px;
+  font-family:'Fraunces',serif;font-weight:800;font-size:1.4rem;
+  border:2.5px solid var(--cream);
+  box-shadow: 4px 4px 0 var(--coral);
+  transform:rotate(-1deg);
+}
+.philo-pillars{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:20px;
+  margin-top:48px;
+}
+.philo-pillar{
+  background:rgba(255,255,255,.05);
+  border:1.5px dashed rgba(245,236,217,.3);
+  border-radius:14px;padding:24px;text-align:center;
+}
+.philo-pillar .num{
+  font-family:'Fraunces',serif;font-weight:900;
+  font-size:2.4rem;color:var(--yellow);line-height:1;
+  margin-bottom:8px;display:block;
+}
+.philo-pillar p{font-weight:600;color:var(--cream);font-size:1rem}
+
+/* ============ Module: Roteiro WhatsApp ============ */
+.whatsapp-section{padding:96px 0}
+.chat-frame{
+  max-width:560px;margin:0 auto;
+  background: #efe7d8;
+  border:2.5px solid var(--ink);
+  border-radius:24px;
+  box-shadow:var(--shadow);
+  overflow:hidden;
+  background-image:
+    radial-gradient(circle at 4px 4px, rgba(0,0,0,.04) 1.5px, transparent 1.5px),
+    radial-gradient(circle at 14px 14px, rgba(0,0,0,.025) 1.5px, transparent 1.5px);
+  background-size: 22px 22px, 22px 22px;
+}
+.chat-head{
+  background:#075e54;color:white;
+  padding:14px 20px;display:flex;align-items:center;gap:12px;
+  border-bottom:2px solid var(--ink);
+}
+.chat-head .avatar{
+  width:38px;height:38px;border-radius:50%;background:var(--teal);
+  display:flex;align-items:center;justify-content:center;
+  font-family:'Fraunces',serif;font-weight:900;border:2px solid white;
+}
+.chat-head .info strong{display:block;font-size:.95rem}
+.chat-head .info small{opacity:.75;font-size:.78rem}
+.chat-body{padding:24px 20px;display:flex;flex-direction:column;gap:14px}
+.chat-bubble{
+  background:var(--whatsapp-bg);
+  border:1.5px solid var(--ink);
+  border-radius:14px 14px 14px 4px;
+  padding:14px 16px 30px;
+  max-width:88%;
+  position:relative;
+  font-size:.97rem;line-height:1.5;
+  box-shadow: 1px 1px 0 rgba(29,29,29,.4);
+}
+.chat-bubble.outgoing{
+  align-self:flex-end;
+  background:#fff;
+  border-radius:14px 14px 4px 14px;
+}
+.chat-bubble .time{
+  position:absolute;bottom:6px;right:12px;
+  font-size:.72rem;color:var(--ink-faint);
+}
+.chat-bubble .copy-btn{
+  position:absolute;top:8px;right:8px;
+  background:var(--ink);color:var(--cream);
+  border:none;
+  font-family:'Nunito',sans-serif;
+  font-size:.7rem;font-weight:800;text-transform:uppercase;letter-spacing:.05em;
+  padding:5px 9px;border-radius:6px;
+  cursor:pointer;
+  opacity:0;transition:opacity .15s, transform .15s;
+}
+.chat-bubble:hover .copy-btn{opacity:1}
+.chat-bubble .copy-btn:hover{transform:scale(1.05)}
+.chat-bubble .copy-btn.copied{background:var(--teal)}
+
+.chat-divider{
+  text-align:center;margin:8px 0;
+  font-size:.72rem;font-weight:700;color:var(--ink-soft);
+  letter-spacing:.1em;text-transform:uppercase;
+}
+.chat-divider span{
+  background:rgba(255,255,255,.5);
+  padding:5px 12px;border-radius:8px;
+  border:1px solid rgba(29,29,29,.1);
+}
+
+.script-tip{
+  max-width:560px;margin:32px auto 0;
+  background:var(--yellow-soft);
+  border:2px dashed var(--ink);
+  border-radius:14px;
+  padding:18px 22px;
+  display:flex;gap:14px;align-items:flex-start;
+}
+.script-tip .icon{
+  flex-shrink:0;width:36px;height:36px;border-radius:50%;
+  background:var(--ink);color:var(--yellow);
+  display:flex;align-items:center;justify-content:center;
+  font-family:'Fraunces',serif;font-weight:900;font-size:1.2rem;
+}
+.script-tip p{font-size:.95rem;font-weight:600;line-height:1.5}
+.script-tip strong{display:block;margin-bottom:2px;font-family:'Fraunces',serif;font-size:1.05rem}
+
+/* ============ Module: Aula Teste ============ */
+.testclass{padding:96px 0;background:var(--cream-2)}
+.testclass-steps{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:24px;
+  margin-bottom:56px;
+}
+.tc-step{
+  background:var(--paper);
+  border:2.5px solid var(--ink);
+  border-radius:18px;
+  padding:24px 22px;
+  box-shadow:var(--shadow);
+  position:relative;
+  transition:transform .15s;
+}
+.tc-step:nth-child(1){transform:rotate(-1deg)}
+.tc-step:nth-child(2){transform:rotate(.6deg)}
+.tc-step:nth-child(3){transform:rotate(-.8deg)}
+.tc-step:hover{transform:translate(-2px,-2px) rotate(0deg)}
+.tc-step-num{
+  position:absolute;top:-16px;left:18px;
+  background:var(--teal);color:white;
+  width:36px;height:36px;border-radius:50%;
+  display:flex;align-items:center;justify-content:center;
+  font-family:'Fraunces',serif;font-weight:900;
+  border:2.5px solid var(--ink);box-shadow:var(--shadow-sm);
+}
+.tc-step-title{
+  font-family:'Fraunces',serif;font-size:1.25rem;font-weight:700;
+  margin:8px 0 6px;
+}
+.tc-step p{font-size:.95rem;color:var(--ink-soft)}
+
+/* Speaking Assessment levels */
+.subsection-title{
+  display:flex;align-items:center;gap:12px;
+  font-family:'Fraunces',serif;font-size:1.6rem;font-weight:700;
+  margin:48px 0 18px;
+}
+.subsection-title .dot{
+  width:14px;height:14px;border-radius:50%;background:var(--coral);
+  border:2px solid var(--ink);box-shadow:1px 1px 0 var(--ink);
+}
+.subsection-title small{
+  font-family:'Caveat',cursive;font-size:1.4rem;color:var(--coral);font-weight:700;
+}
+.speaking-grid{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:16px;
+}
+.level-card{
+  background:var(--paper);
+  border:2.5px solid var(--ink);
+  border-radius:16px;
+  padding:22px 20px;
+  box-shadow:var(--shadow);
+  position:relative;
+  display:flex;flex-direction:column;
+}
+.level-card.a1{background:#f6c5d0}
+.level-card.a2{background:#e9d4f5}
+.level-card.b1{background:#d6e9a8}
+.level-card.b2{background:#ffc89e}
+.level-badge{
+  position:absolute;top:-14px;left:18px;
+  background:var(--ink);color:var(--cream);
+  font-family:'Fraunces',serif;font-weight:900;
+  font-size:1rem;padding:6px 14px;
+  border-radius:8px;border:2px solid var(--cream);
+  box-shadow:var(--shadow-sm);
+}
+.level-card ul{list-style:none;margin-top:14px;display:grid;gap:10px}
+.level-card li{
+  background:rgba(255,255,255,.55);
+  border:1.5px solid var(--ink);
+  border-radius:8px;
+  padding:9px 11px;
+  font-size:.88rem;font-weight:600;line-height:1.35;
+}
+.bonus-q{
+  margin-top:24px;text-align:center;
+  background:var(--teal);color:white;
+  padding:14px 20px;border-radius:14px;
+  border:2.5px solid var(--ink);
+  box-shadow:var(--shadow);
+  font-family:'Fraunces',serif;font-weight:700;font-size:1.15rem;
+  display:inline-flex;
+  margin-left:50%;transform:translateX(-50%);
+}
+
+/* Needs Analysis */
+.needs-grid{
+  display:grid;grid-template-columns:1fr 1fr;gap:24px;
+  margin-top:20px;
+}
+.needs-card{
+  background:var(--paper);
+  border:2.5px solid var(--ink);
+  border-radius:18px;
+  padding:24px 24px;
+  box-shadow:var(--shadow);
+}
+.needs-card h4{
+  font-family:'Fraunces',serif;font-size:1.2rem;
+  margin-bottom:14px;color:var(--teal-dark);
+  padding-bottom:10px;border-bottom:2px dashed var(--ink);
+}
+.needs-field{margin-bottom:14px}
+.needs-field label{
+  display:block;font-size:.82rem;font-weight:700;color:var(--ink-soft);
+  margin-bottom:5px;letter-spacing:.02em;
+}
+.needs-field .placeholder{
+  background:var(--cream);
+  border:1.5px solid var(--ink);
+  border-radius:8px;
+  padding:9px 12px;
+  font-size:.92rem;color:var(--ink-faint);
+  font-style:italic;
+  min-height:18px;
+}
+.needs-stars{display:flex;gap:6px;flex-direction:column}
+.needs-stars-row{display:flex;justify-content:space-between;align-items:center;font-size:.92rem;font-weight:600}
+.star-row{display:inline-flex;gap:3px}
+.star-row .star{
+  color:var(--ink);
+  font-size:1.1rem;
+}
+.needs-note{
+  margin-top:18px;
+  padding:14px 16px;
+  background:var(--yellow-soft);border:1.5px dashed var(--ink);border-radius:10px;
+  font-size:.88rem;font-weight:600;
+}
+
+/* Mini Aulas */
+.mini-lessons{
+  display:grid;grid-template-columns:1fr 1fr;gap:24px;
+  margin-top:18px;
+}
+.lesson-card{
+  border-radius:18px;
+  border:2.5px solid var(--ink);
+  overflow:hidden;
+  box-shadow:var(--shadow);
+  display:flex;flex-direction:column;
+}
+.lesson-card .lesson-cover{
+  padding:48px 28px;
+  position:relative;
+  display:flex;flex-direction:column;justify-content:space-between;
+  min-height:200px;
+}
+.lesson-card.l1 .lesson-cover{background: linear-gradient(135deg, #ffb84d, #ff7a3d)}
+.lesson-card.l2 .lesson-cover{background: linear-gradient(135deg, #f55757, #c92e2e)}
+.lesson-card .lesson-cover h4{
+  font-family:'Fraunces',serif;font-size:1.6rem;color:white;
+  line-height:1.1;text-shadow:2px 2px 0 rgba(0,0,0,.15);
+}
+.lesson-card .lesson-cover .level{
+  font-family:'Caveat',cursive;color:white;font-size:1.3rem;margin-top:14px;align-self:flex-start;
+  background:rgba(0,0,0,.2);padding:4px 12px;border-radius:6px;
+}
+.lesson-card .lesson-meta{
+  background:var(--paper);padding:18px 22px;
+  display:flex;justify-content:space-between;align-items:center;gap:14px;
+}
+.lesson-card .lesson-meta small{font-size:.85rem;color:var(--ink-soft);font-weight:600}
+.lesson-card .lesson-meta a{
+  text-decoration:none;
+  background:var(--ink);color:var(--cream);
+  padding:8px 14px;border-radius:8px;
+  font-size:.82rem;font-weight:800;
+  display:inline-flex;align-items:center;gap:6px;
+  white-space:nowrap;
+}
+
+/* ============ Module: Pitch ============ */
+.pitch-section{padding:96px 0}
+.pitch-flow{
+  display:grid;grid-template-columns:1fr 1fr;gap:32px;margin-top:24px;
+}
+.pitch-card{
+  background:var(--paper);
+  border:2.5px solid var(--ink);
+  border-radius:18px;
+  padding:30px 28px;
+  box-shadow:var(--shadow);
+  position:relative;
+}
+.pitch-card.pitch-q{background:var(--mint)}
+.pitch-card .small-tag{
+  display:inline-block;
+  background:var(--ink);color:var(--cream);
+  font-family:'Nunito',sans-serif;font-size:.7rem;font-weight:900;
+  letter-spacing:.08em;text-transform:uppercase;
+  padding:4px 10px;border-radius:6px;margin-bottom:14px;
+}
+.pitch-card h4{
+  font-family:'Fraunces',serif;font-size:1.35rem;margin-bottom:14px;line-height:1.15;
+}
+.pitch-card .qlist{list-style:none;display:grid;gap:12px}
+.pitch-card .qlist li{
+  background:rgba(255,255,255,.5);
+  border-left:3px solid var(--coral);
+  border-radius:0 10px 10px 0;
+  padding:10px 14px;
+  font-size:.96rem;font-style:italic;
+  font-family:'Fraunces',serif;font-weight:500;
+}
+.pitch-card.pitch-q .qlist li{border-left-color:var(--teal-dark);background:rgba(255,255,255,.6)}
+
+.objection-section{
+  margin-top:48px;
+  background:var(--ink);color:var(--cream);
+  border-radius:22px;
+  padding:40px 36px;
+  box-shadow:6px 6px 0 var(--coral);
+  position:relative;
+}
+.objection-tag{
+  display:inline-block;
+  background:var(--coral);color:white;
+  font-family:'Fraunces',serif;font-weight:800;
+  padding:6px 14px;border-radius:8px;
+  font-size:.9rem;letter-spacing:.04em;
+  transform:rotate(-2deg);margin-bottom:18px;
+}
+.objection-q{
+  font-family:'Fraunces',serif;font-size:1.6rem;font-style:italic;
+  color:var(--yellow);margin-bottom:18px;
+}
+.objection-q::before{content:"— "}
+.objection-answer{margin-bottom:18px;font-size:1.05rem;line-height:1.6;color:var(--cream)}
+.objection-bullets{
+  list-style:none;display:grid;gap:10px;margin-bottom:24px;
+}
+.objection-bullets li{
+  display:flex;align-items:center;gap:10px;
+  background:rgba(255,255,255,.08);
+  padding:10px 14px;border-radius:10px;
+  border:1px dashed rgba(245,236,217,.2);
+  font-weight:600;
+}
+.objection-bullets li::before{
+  content:"✓";width:22px;height:22px;border-radius:50%;
+  background:var(--yellow);color:var(--ink);
+  display:inline-flex;align-items:center;justify-content:center;
+  font-weight:900;font-size:12px;flex-shrink:0;
+}
+.objection-kicker{
+  font-family:'Caveat',cursive;font-size:1.6rem;color:var(--yellow);
+  display:block;transform:rotate(-1deg);
+}
+
+/* ============ Module: Calculadora ============ */
+.calc-module{
+  background:linear-gradient(180deg, var(--cream-2), var(--cream));
+  padding:96px 0;position:relative;
+}
+.calc-tabs{
+  display:flex;gap:10px;margin:32px 0 22px;
+  background:var(--paper);
+  border:2.5px solid var(--ink);
+  border-radius:14px;
+  padding:6px;
+  box-shadow:var(--shadow);
+  max-width:fit-content;
+}
+.calc-tab{
+  background:transparent;border:none;
+  font-family:'Nunito',sans-serif;font-weight:800;font-size:.95rem;
+  padding:12px 22px;border-radius:8px;cursor:pointer;
+  color:var(--ink);
+  display:inline-flex;align-items:center;gap:10px;
+  transition: background .15s;
+}
+.calc-tab .tab-num{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:22px;height:22px;border-radius:50%;
+  background:var(--teal-light);color:var(--ink);
+  font-size:.78rem;font-weight:900;
+}
+.calc-tab:hover{background:rgba(0,0,0,.05)}
+.calc-tab.active{
+  background:var(--ink);color:var(--cream);
+}
+.calc-tab.active .tab-num{background:var(--yellow);color:var(--ink)}
+
+.calc-panel{display:none}
+.calc-panel.active{display:block}
+
+/* Tab 1: Hora Aula */
+.hour-layout{
+  display:grid;grid-template-columns:1.4fr 1fr;gap:32px;
+  align-items:start;
+}
+.calc-form{
+  background:var(--paper);
+  border:2.5px solid var(--ink);
+  border-radius:20px;
+  box-shadow:var(--shadow);
+  padding:0;
+  overflow:hidden;
+}
+.calc-form-section{
+  padding:28px 30px;
+  border-bottom:2.5px dashed var(--ink);
+}
+.calc-form-section:last-child{border-bottom:none}
+.calc-form-section h4{
+  font-family:'Fraunces',serif;font-size:1.25rem;
+  margin-bottom:6px;display:flex;align-items:center;gap:10px;
+}
+.calc-form-section h4 .sec-num{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:28px;height:28px;border-radius:50%;
+  background:var(--coral);color:white;
+  font-family:'Fraunces',serif;font-weight:900;font-size:.95rem;
+  border:2px solid var(--ink);
+}
+.calc-form-section .desc{
+  font-size:.92rem;color:var(--ink-soft);margin-bottom:18px;
+}
+.field-row{
+  display:grid;grid-template-columns:1fr 1fr;gap:14px;
+}
+.field-row.three{grid-template-columns:repeat(3,1fr)}
+.field{margin-bottom:14px}
+.field:last-child{margin-bottom:0}
+.field label{
+  display:block;font-weight:700;font-size:.86rem;margin-bottom:6px;color:var(--ink-soft);
+}
+.field-input-wrap{position:relative}
+.field-input-wrap .prefix{
+  position:absolute;left:12px;top:50%;transform:translateY(-50%);
+  font-weight:800;color:var(--ink-soft);font-size:.92rem;
+}
+.field input{
+  width:100%;
+  padding:11px 14px 11px 34px;
+  border:2px solid var(--ink);
+  border-radius:9px;
+  font-family:'Nunito';font-size:.98rem;font-weight:700;
+  background:white;color:var(--ink);
+  transition: box-shadow .15s;
+}
+.field input.no-prefix{padding-left:14px}
+.field input:focus{outline:none;box-shadow:2px 2px 0 var(--teal)}
+
+.cost-grid{
+  display:grid;grid-template-columns:1fr 1fr;gap:12px;
+  margin-top:6px;
+}
+.cost-grid .field{margin-bottom:0}
+.cost-grid .field label{font-size:.78rem}
+
+.add-cost-btn{
+  margin-top:14px;
+  background:transparent;border:1.5px dashed var(--ink);
+  color:var(--ink);font-family:'Nunito';font-weight:800;
+  padding:10px 16px;border-radius:9px;cursor:pointer;
+  font-size:.88rem;
+}
+.add-cost-btn:hover{background:var(--cream)}
+
+.cost-custom-row{
+  display:grid;grid-template-columns:1fr 110px 30px;gap:8px;align-items:end;
+  margin-top:10px;
+}
+.cost-custom-row input{padding-left:14px}
+.cost-custom-row .field-input-wrap input{padding-left:34px}
+.cost-custom-row .remove-btn{
+  background:var(--coral);color:white;border:1.5px solid var(--ink);
+  width:30px;height:42px;border-radius:8px;cursor:pointer;
+  font-weight:900;font-size:1.1rem;
+}
+
+/* Result panel */
+.result-panel{
+  background:var(--ink);
+  color:var(--cream);
+  border-radius:20px;
+  padding:32px 28px;
+  box-shadow:var(--shadow);
+  position:sticky;top:110px;
+}
+.result-panel.tail{position:relative;top:0}
+.result-label{
+  font-family:'Caveat',cursive;font-size:1.5rem;color:var(--yellow);
+  transform:rotate(-1deg);margin-bottom:2px;
+}
+.result-title{
+  font-family:'Fraunces',serif;font-size:1.15rem;font-weight:700;
+  margin-bottom:10px;color:var(--cream);
+}
+.result-value{
+  font-family:'Fraunces',serif;font-weight:900;
+  font-size:clamp(2.8rem,5.5vw,3.8rem);
+  color:var(--yellow);line-height:1;letter-spacing:-.03em;
+  margin-bottom:6px;
+}
+.result-suffix{font-size:.92rem;opacity:.85;font-weight:600;margin-bottom:18px}
+
+.result-breakdown{
+  background:rgba(255,255,255,.06);
+  border:1.5px dashed rgba(245,236,217,.2);
+  border-radius:12px;
+  padding:14px 16px;
+  margin-top:18px;
+  font-size:.88rem;
+}
+.result-breakdown .row{
+  display:flex;justify-content:space-between;
+  padding:5px 0;
+  border-bottom:1px dashed rgba(245,236,217,.15);
+}
+.result-breakdown .row:last-child{border-bottom:none}
+.result-breakdown .row span:first-child{opacity:.8}
+.result-breakdown .row span:last-child{font-weight:800}
+
+.result-hint{
+  margin-top:16px;font-size:.82rem;font-style:italic;opacity:.7;line-height:1.45;
+}
+
+/* Tab 2: Pacote VIP */
+.vip-layout{
+  display:grid;grid-template-columns:1fr 1fr;gap:32px;
+  align-items:start;
+}
+.vip-hero{
+  background:var(--paper);
+  border:2.5px solid var(--ink);
+  border-radius:20px;padding:28px 30px;
+  box-shadow:var(--shadow);
+}
+.vip-hero .source{
+  font-size:.88rem;color:var(--ink-soft);margin-bottom:6px;font-weight:600;
+}
+.vip-hero .source strong{color:var(--ink)}
+.vip-hero .hour-show{
+  font-family:'Fraunces',serif;font-weight:800;font-size:2rem;
+  color:var(--teal-dark);margin-bottom:16px;
+}
+
+/* Tab 3: Planos table */
+.plans-intro{margin-bottom:24px}
+.plans-table-wrap{
+  background:var(--paper);
+  border:2.5px solid var(--ink);
+  border-radius:20px;
+  box-shadow:var(--shadow);
+  overflow:hidden;
+}
+.plans-section{padding:28px 32px;border-bottom:2.5px dashed var(--ink)}
+.plans-section:last-child{border-bottom:none}
+.plans-section h4{
+  font-family:'Fraunces',serif;font-size:1.4rem;margin-bottom:6px;
+  display:flex;align-items:center;gap:10px;
+}
+.plans-section .desc{font-size:.92rem;color:var(--ink-soft);margin-bottom:18px}
+.plan-row{
+  display:grid;grid-template-columns:1.4fr 1fr 1fr 1.1fr;
+  gap:14px;padding:14px 0;
+  border-bottom:1.5px dashed rgba(29,29,29,.15);
+  align-items:center;
+}
+.plan-row:last-child{border-bottom:none}
+.plan-row.head{
+  font-size:.74rem;font-weight:900;text-transform:uppercase;letter-spacing:.06em;
+  color:var(--ink-soft);
+  padding-bottom:10px;border-bottom:2px solid var(--ink);
+}
+.plan-row .pname{font-weight:800;font-family:'Fraunces',serif;font-size:1.05rem}
+.plan-row .pname small{display:block;font-family:'Nunito';font-size:.78rem;color:var(--ink-soft);font-weight:600}
+.plan-row .ptotal{font-family:'Fraunces',serif;font-weight:900;font-size:1.25rem;color:var(--teal-dark)}
+.plan-row .pmonthly{font-weight:700;color:var(--ink)}
+.plan-row .phour{color:var(--ink-soft);font-weight:600;font-size:.92rem}
+.plans-section.group .plan-row{grid-template-columns:1.4fr 1fr 1fr 1.1fr 1.1fr}
+
+/* Group totals box */
+.group-note{
+  background:var(--yellow-soft);
+  border:2px dashed var(--ink);
+  border-radius:12px;padding:14px 18px;margin-top:16px;
+  font-size:.92rem;font-weight:600;
+  display:flex;align-items:flex-start;gap:10px;
+}
+.group-note .icon{
+  font-family:'Fraunces',serif;font-weight:900;font-size:1.2rem;
+  width:30px;height:30px;border-radius:50%;background:var(--ink);color:var(--yellow);
+  display:flex;align-items:center;justify-content:center;flex-shrink:0;
+}
+
+/* ============ Module: Calendário ============ */
+.calendar-module{padding:96px 0;background:var(--cream-2)}
+.calendar-grid{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:18px;
+  margin-top:18px;
+}
+.cal-month{
+  background:var(--paper);
+  border:2px solid var(--ink);
+  border-radius:14px;
+  padding:14px;
+  box-shadow:var(--shadow-sm);
+}
+.cal-month h5{
+  font-family:'Fraunces',serif;font-size:1.05rem;text-align:center;
+  margin-bottom:8px;letter-spacing:.01em;
+}
+.cal-grid{
+  display:grid;grid-template-columns:repeat(7,1fr);gap:1px;
+  font-size:.72rem;text-align:center;
+}
+.cal-grid .dow{font-weight:800;color:var(--ink-soft);padding:3px 0;font-size:.66rem}
+.cal-grid .day{
+  padding:3px 0;border-radius:4px;
+  font-weight:600;
+}
+.cal-grid .day.weekend{color:var(--ink-faint)}
+.cal-grid .day.holiday{
+  background:var(--coral);color:white;font-weight:800;
+}
+.cal-grid .day.empty{visibility:hidden}
+
+.cal-legend{
+  display:flex;justify-content:center;gap:18px;margin-top:24px;
+  font-size:.85rem;font-weight:600;
+  flex-wrap:wrap;
+}
+.cal-legend span{display:inline-flex;align-items:center;gap:6px}
+.cal-legend .swatch{width:14px;height:14px;border-radius:3px;border:1px solid var(--ink)}
+.cal-legend .swatch.holiday{background:var(--coral)}
+.cal-legend .swatch.weekend{background:var(--cream)}
+.cal-legend .swatch.weekday{background:white}
+
+/* ============ Module: Downloads ============ */
+.downloads{padding:96px 0;background:var(--ink);color:var(--cream)}
+.downloads .section-eyebrow{color:var(--yellow)}
+.downloads .section-eyebrow .module-pill{background:var(--cream);color:var(--ink)}
+.downloads h2{color:var(--cream)}
+.downloads .section-intro{color:rgba(245,236,217,.85)}
+.dl-grid{
+  display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:32px;
+}
+.dl-card{
+  background:rgba(255,255,255,.04);
+  border:1.5px dashed rgba(245,236,217,.3);
+  border-radius:14px;padding:24px 26px;
+  display:flex;gap:16px;align-items:center;
+  transition: background .15s, border-color .15s, transform .15s;
+}
+.dl-card:hover{
+  background:rgba(255,255,255,.08);border-color:var(--yellow);transform:translate(-2px,-2px);
+}
+.dl-icon{
+  flex-shrink:0;width:54px;height:54px;border-radius:12px;
+  background:var(--yellow);color:var(--ink);
+  display:flex;align-items:center;justify-content:center;
+  font-family:'Fraunces',serif;font-weight:900;font-size:1.1rem;
+  border:2px solid var(--cream);
+  box-shadow: 2px 2px 0 var(--coral);
+}
+.dl-card.xlsx .dl-icon{background:var(--mint)}
+.dl-card.pdf .dl-icon{background:var(--coral-soft)}
+.dl-card .dl-text{flex:1}
+.dl-card h4{font-family:'Fraunces',serif;font-size:1.15rem;color:var(--cream);margin-bottom:4px}
+.dl-card p{font-size:.88rem;color:rgba(245,236,217,.75);font-weight:600}
+.dl-card a.dl-btn{
+  text-decoration:none;
+  background:var(--yellow);color:var(--ink);
+  padding:10px 16px;border-radius:9px;
+  font-size:.82rem;font-weight:900;letter-spacing:.04em;
+  border:2px solid var(--cream);
+  white-space:nowrap;
+  transition: transform .12s;
+}
+.dl-card a.dl-btn:hover{transform:scale(1.04)}
+
+/* ============ Footer ============ */
+footer{
+  background:var(--ink);color:rgba(245,236,217,.6);
+  padding:40px 0 32px;
+  border-top:1.5px dashed rgba(245,236,217,.18);
+  text-align:center;font-size:.88rem;
+}
+footer .brand-mark{transform:rotate(-4deg) scale(.9);margin-bottom:14px;display:inline-flex}
+footer a{color:var(--cream);text-decoration:underline;text-decoration-color:rgba(255,255,255,.3)}
+
+/* ============ Responsive ============ */
+@media (max-width:960px){
+  .site-header-inner{flex-direction:column;gap:12px;padding:12px 16px}
+  .site-nav{width:100%}
+  .hour-layout, .vip-layout{grid-template-columns:1fr;gap:24px}
+  .result-panel{position:relative;top:0}
+  .needs-grid, .pitch-flow, .mini-lessons{grid-template-columns:1fr}
+  .speaking-grid{grid-template-columns:1fr 1fr}
+  .testclass-steps{grid-template-columns:1fr}
+  .philo-pillars{grid-template-columns:1fr}
+  .calendar-grid{grid-template-columns:repeat(2,1fr)}
+  .dl-grid{grid-template-columns:1fr}
+  .plan-row, .plans-section.group .plan-row{grid-template-columns:1fr 1fr;font-size:.88rem}
+  .plan-row.head{display:none}
+  .plan-row .pname{grid-column:1/-1}
+}
+@media (max-width:560px){
+  section{padding:60px 0}
+  .field-row, .field-row.three, .cost-grid{grid-template-columns:1fr}
+  .calc-form-section{padding:22px 22px}
+  .speaking-grid{grid-template-columns:1fr}
+  .calendar-grid{grid-template-columns:1fr}
+  .calc-tabs{flex-wrap:wrap}
+  .calc-tab{padding:10px 14px;font-size:.86rem}
+}
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="site-header-inner">
+    <div class="brand">
+      <div class="brand-mark">W</div>
+      <div class="brand-text">
+        <span class="brand-name">Roteiro de Vendas & Precificação</span>
+        <span class="brand-sub">WeHelpU Teacher</span>
+      </div>
+    </div>
+    <nav class="site-nav" aria-label="Módulos">
+      <a href="#filosofia"><span class="num">1</span> Filosofia</a>
+      <a href="#roteiro"><span class="num">2</span> Roteiro</a>
+      <a href="#aula-teste"><span class="num">3</span> Aula Teste</a>
+      <a href="#pitch"><span class="num">4</span> Pitch</a>
+      <a href="#calculadora"><span class="num">5</span> Calculadora</a>
+      <a href="#calendario"><span class="num">6</span> Calendário</a>
+      <a href="#downloads"><span class="num">7</span> Downloads</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <div class="container container--narrow">
+    <span class="eyebrow">Acesso liberado · Teacher Edition</span>
+    <h1 class="display">Bem-vinda, Teacher. Esse é o teu <span class="hl">manual completo</span> de vendas e precificação.</h1>
+    <p class="intro">
+      Tudo que tu precisa pra parar de cobrar barato, fechar pacotes de 6 meses e estruturar a tua agenda: o roteiro do WhatsApp, a aula teste com speaking assessment e needs analysis, o pitch, e a calculadora interativa que define a tua hora-aula.
+    </p>
+    <div class="hero-meta">
+      <span><span class="dot"></span> 7 módulos</span>
+      <span><span class="dot dot--y"></span> Calculadora interativa</span>
+      <span><span class="dot dot--c"></span> Mensagens prontas pra copiar</span>
+      <span><span class="dot dot--m"></span> Todos os PDFs incluídos</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MÓDULO 1: FILOSOFIA ============ -->
+<section class="philosophy" id="filosofia">
+  <div class="container container--narrow">
+    <div class="section-header center">
+      <span class="section-eyebrow">A base de tudo <span class="module-pill">Módulo 1</span></span>
+      <h2 class="display" style="color:var(--cream)">A filosofia da venda</h2>
+    </div>
+
+    <div class="philo-card">
+      <p class="philo-quote">
+        <span class="mark">"</span>As pessoas <strong>amam</strong> comprar, mas <strong>odeiam</strong> quando tentam vender algo para elas.<span class="mark">"</span>
+      </p>
+      <div class="philo-arrow">↓ então…</div>
+      <div class="philo-conclusion">Deixe que elas mesmas se vendam.</div>
+    </div>
+
+    <div class="philo-pillars">
+      <div class="philo-pillar">
+        <span class="num">01</span>
+        <p>As pessoas <strong>gostam de falar de si</strong> — sobre seus objetivos, dores e sonhos.</p>
+      </div>
+      <div class="philo-pillar">
+        <span class="num">02</span>
+        <p>Portanto: <strong>elas mesmas se vendem</strong> se tu souber conduzir a conversa.</p>
+      </div>
+      <div class="philo-pillar">
+        <span class="num">03</span>
+        <p>Teu papel não é empurrar. É <strong>fazer as perguntas certas</strong> na ordem certa.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MÓDULO 2: ROTEIRO WHATSAPP ============ -->
+<section class="whatsapp-section" id="roteiro">
+  <div class="container container--narrow">
+    <div class="section-header center">
+      <span class="section-eyebrow">Chegou meu prospect <span class="module-pill">Módulo 2</span></span>
+      <h2 class="display">O roteiro do WhatsApp</h2>
+      <p class="section-intro" style="margin-left:auto;margin-right:auto">Passa o mouse em qualquer mensagem e clica em <strong>Copiar</strong> pra mandar direto pro teu lead.</p>
+    </div>
+
+    <div class="chat-frame">
+      <div class="chat-head">
+        <div class="avatar">A</div>
+        <div class="info">
+          <strong>Aluna em potencial</strong>
+          <small>online agora</small>
+        </div>
+      </div>
+      <div class="chat-body">
+
+        <div class="chat-divider"><span>Primeiro contato</span></div>
+
+        <div class="chat-bubble outgoing" data-copy="Hi dear!! Tudo bem contigo?
+Me conta um pouquinho de ti, tua experiência com o idioma, se tem algum bloqueio, se já estudou antes...
+E principalmente: qual teu objetivo?">
+          <button class="copy-btn">Copiar</button>
+          Hi dear!! Tudo bem contigo?<br/><br/>
+          Me conta um pouquinho de ti, tua experiência com o idioma, se tem algum bloqueio, se já estudou antes...<br/><br/>
+          E principalmente: qual teu objetivo?
+          <span class="time">14:02</span>
+        </div>
+
+        <div class="chat-bubble">
+          <em>[Espera ela responder. Ela vai contar sobre ela — porque pessoas gostam de falar de si.]</em>
+          <span class="time">14:08</span>
+        </div>
+
+        <div class="chat-divider"><span>Depois da resposta dela</span></div>
+
+        <div class="chat-bubble outgoing" data-copy="Great! Muito importante mesmo para [objetivo dela]!
+Então o foco inicial seria [objetivo], isso?
+
+E quanto a horários, qual tua disponibilidade?">
+          <button class="copy-btn">Copiar</button>
+          Great! Muito importante mesmo para <strong>[objetivo dela]</strong>!<br/>
+          Então o foco inicial seria <strong>[objetivo]</strong>, isso?<br/><br/>
+          E quanto a horários, qual tua disponibilidade?
+          <span class="time">14:11</span>
+        </div>
+
+        <div class="chat-divider"><span>Convite pra aula teste</span></div>
+
+        <div class="chat-bubble outgoing" data-copy="Ótimo!! Vamos marcar uma aula teste? Nela vamos verificar teu nível de fala, ver ainda melhor teus objetivos e fazer uma mini aula para ti ver se gosta da metodologia. Que tal?">
+          <button class="copy-btn">Copiar</button>
+          Ótimo!! Vamos marcar uma aula teste? Nela vamos verificar teu nível de fala, ver ainda melhor teus objetivos e fazer uma mini aula para ti ver se gosta da metodologia. Que tal?
+          <span class="time">14:14</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="script-tip">
+      <div class="icon">!</div>
+      <p>
+        <strong>Lembra:</strong>
+        O segredo é não empurrar nada. Tu só pergunta, escuta, repete pra confirmar e convida pra aula teste. A aluna sai dessa conversa achando que a ideia foi dela.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MÓDULO 3: AULA TESTE ============ -->
+<section class="testclass" id="aula-teste">
+  <div class="container">
+    <div class="section-header center">
+      <span class="section-eyebrow">No dia da aula teste <span class="module-pill">Módulo 3</span></span>
+      <h2 class="display">A aula teste em 3 etapas</h2>
+      <p class="section-intro" style="margin-left:auto;margin-right:auto">A estrutura que transforma curiosa em aluna pagante: confirma o nível, descobre as preferências, prova a metodologia.</p>
+    </div>
+
+    <div class="testclass-steps">
+      <div class="tc-step">
+        <span class="tc-step-num">1</span>
+        <h3 class="tc-step-title">Confirmação da dor</h3>
+        <p>"Quais desafios você vem enfrentando para chegar nesse resultado?" → repete o que ouviu → "É isso mesmo?" → "O que vai acontecer se você não resolver isso?"</p>
+      </div>
+      <div class="tc-step">
+        <span class="tc-step-num">2</span>
+        <h3 class="tc-step-title">Speaking + Needs</h3>
+        <p>Avaliação de speaking pelas perguntas por nível (A1→B2) + preenchimento da needs analysis (hobbies, séries, objetivos, dream).</p>
+      </div>
+      <div class="tc-step">
+        <span class="tc-step-num">3</span>
+        <h3 class="tc-step-title">Mini-aula</h3>
+        <p>A aluna já sai aprendendo. Usa uma das mini-aulas prontas (elementary ou intermediate) pra mostrar tua didática.</p>
+      </div>
+    </div>
+
+    <!-- Speaking Assessment -->
+    <div class="subsection-title">
+      <span class="dot"></span>
+      <span>Speaking Assessment</span>
+      <small>— do A1 ao B2</small>
+    </div>
+
+    <div class="speaking-grid">
+      <div class="level-card a1">
+        <span class="level-badge">A1</span>
+        <ul>
+          <li>What is your name?</li>
+          <li>Where are you from?</li>
+          <li>Who do you live with? Tell me more about your family…</li>
+          <li>What do you do? Where do you work?</li>
+        </ul>
+      </div>
+      <div class="level-card a2">
+        <span class="level-badge">A2</span>
+        <ul>
+          <li>What does your daily routine look like?</li>
+          <li>What do you do in your free time? On the weekends?</li>
+          <li>What did you do last weekend?</li>
+        </ul>
+      </div>
+      <div class="level-card b1">
+        <span class="level-badge">B1</span>
+        <ul>
+          <li>What are your plans for the next holidays?</li>
+          <li>Have you ever been to a different country? How was it?</li>
+          <li>Have you ever seen snow, where was it?</li>
+        </ul>
+      </div>
+      <div class="level-card b2">
+        <span class="level-badge">B2</span>
+        <ul>
+          <li>What are some of the things you used to do and you miss from your childhood?</li>
+          <li>Would you like to visit another country? If so, which? Why?</li>
+          <li>What was the most interesting thing that happened on one of your holidays?</li>
+          <li>Have you ever eaten exotic food in one of your travels?</li>
+          <li>What would you do if you won the lottery?</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="bonus-q">★ Pergunta-chave: Why do you want to study English?</div>
+
+    <!-- Needs Analysis -->
+    <div class="subsection-title" style="margin-top:64px">
+      <span class="dot" style="background:var(--teal)"></span>
+      <span>Needs Analysis</span>
+      <small>— o diagnóstico completo</small>
+    </div>
+
+    <div class="needs-grid">
+      <div class="needs-card">
+        <h4>Personal Information</h4>
+        <div class="needs-field"><label>Name</label><div class="placeholder">Nome da aluna</div></div>
+        <div class="needs-field"><label>Level</label><div class="placeholder">A1 / A2 / B1 / B2 / C1</div></div>
+      </div>
+
+      <div class="needs-card">
+        <h4>Skills (1 a 5 estrelas)</h4>
+        <div class="needs-stars">
+          <div class="needs-stars-row"><span>Reading</span><span class="star-row"><span class="star">☆</span><span class="star">☆</span><span class="star">☆</span><span class="star">☆</span><span class="star">☆</span></span></div>
+          <div class="needs-stars-row"><span>Listening</span><span class="star-row"><span class="star">☆</span><span class="star">☆</span><span class="star">☆</span><span class="star">☆</span><span class="star">☆</span></span></div>
+          <div class="needs-stars-row"><span>Speaking</span><span class="star-row"><span class="star">☆</span><span class="star">☆</span><span class="star">☆</span><span class="star">☆</span><span class="star">☆</span></span></div>
+          <div class="needs-stars-row"><span>Writing</span><span class="star-row"><span class="star">☆</span><span class="star">☆</span><span class="star">☆</span><span class="star">☆</span><span class="star">☆</span></span></div>
+        </div>
+        <div class="needs-field" style="margin-top:14px"><label>Skills to improve</label><div class="placeholder">Quais ela quer melhorar primeiro</div></div>
+      </div>
+
+      <div class="needs-card">
+        <h4>Time</h4>
+        <div class="needs-field"><label>Faz homework? Quantas horas/semana?</label><div class="placeholder">Sim / Não · ___ horas</div></div>
+        <div class="needs-field"><label>Assiste filmes/séries em inglês? Quantas horas/semana?</label><div class="placeholder">Sim / Não · ___ horas</div></div>
+      </div>
+
+      <div class="needs-card">
+        <h4>Activities & Preferences</h4>
+        <div class="needs-field"><label>Filmes/séries sem legenda — quais?</label><div class="placeholder">Séries que assiste</div></div>
+        <div class="needs-field"><label>Gêneros (filme, música)</label><div class="placeholder">O que curte</div></div>
+        <div class="needs-field"><label>Tópicos de interesse + Hobbies</label><div class="placeholder">Sobre o que adora falar</div></div>
+        <div class="needs-field"><label>Lê notícias em inglês? Onde?</label><div class="placeholder">Sites / newspapers</div></div>
+        <div class="needs-field"><label>Apps em inglês + Apps pra aprender</label><div class="placeholder">O que ela já usa</div></div>
+        <div class="needs-field"><label>🌟 Dream</label><div class="placeholder">O sonho que o inglês destrava</div></div>
+      </div>
+    </div>
+
+    <div class="needs-note">
+      <strong>💡 Por que isso importa:</strong> O needs analysis é o "anamnese" da academia. Vira a base pra personalizar todas as aulas — e prova pro aluno que tu vai além do "vamos abrir o livro".
+    </div>
+
+    <!-- Mini-aulas -->
+    <div class="subsection-title" style="margin-top:64px">
+      <span class="dot" style="background:var(--yellow)"></span>
+      <span>Mini-Aulas demo</span>
+      <small>— a aluna já sai aprendendo</small>
+    </div>
+
+    <div class="mini-lessons">
+      <div class="lesson-card l1">
+        <div class="lesson-cover">
+          <h4>Ordering food<br/>in a restaurant</h4>
+          <span class="level">Elementary</span>
+        </div>
+        <div class="lesson-meta">
+          <small>Slides + PDF + Vocabulary</small>
+          <a href="#downloads">Acessar →</a>
+        </div>
+      </div>
+      <div class="lesson-card l2">
+        <div class="lesson-cover">
+          <h4>How To Succeed In Life<br/>— Michelle Obama</h4>
+          <span class="level">Intermediate</span>
+        </div>
+        <div class="lesson-meta">
+          <small>Slides + PDF + Talking Point</small>
+          <a href="#downloads">Acessar →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MÓDULO 4: PITCH ============ -->
+<section class="pitch-section" id="pitch">
+  <div class="container">
+    <div class="section-header center">
+      <span class="section-eyebrow">Depois da aula teste <span class="module-pill">Módulo 4</span></span>
+      <h2 class="display">O Pitch &amp; o fechamento</h2>
+      <p class="section-intro" style="margin-left:auto;margin-right:auto">A sequência exata pra apresentar valor, mostrar o caminho e contornar a clássica "vou dar uma pensadinha".</p>
+    </div>
+
+    <div class="pitch-flow">
+      <div class="pitch-card">
+        <span class="small-tag">Confirmação</span>
+        <h4>Faz sentido pra você?</h4>
+        <ul class="qlist">
+          <li>"E aí, o que achou da aula, <strong>faz sentido para você</strong>?"</li>
+          <li>"Pelo que percebi seus desafios são esses, <strong>confirma</strong>?"</li>
+          <li>Pontue as estratégias que ela precisa (estudo guiado, aulas comunicativas, contato extraclasse…)</li>
+          <li>"Você acredita que se tiver esses pontos consegue <strong>chegar no seu objetivo</strong>?"</li>
+        </ul>
+      </div>
+
+      <div class="pitch-card pitch-q">
+        <span class="small-tag" style="background:var(--teal-dark)">Apresentação de preço</span>
+        <h4>Quanto a valores, funciona assim:</h4>
+        <ul class="qlist">
+          <li><strong>1 vez/semana:</strong> 20 aulas no semestre, em 6x de [valor]</li>
+          <li><strong>2 vezes/semana:</strong> 40 aulas no semestre, em 6x de [valor]</li>
+          <li>Apresenta os <strong>dois</strong>. A escolha entre A e B substitui o "sim ou não".</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="objection-section">
+      <span class="objection-tag">Tratamento de objeção</span>
+      <p class="objection-q">Vou dar uma pensadinha…</p>
+      <p class="objection-answer">A resposta não é insistir. É <strong>somar valor ao pacote</strong> e mostrar que o investimento cabe no bolso:</p>
+      <ul class="objection-bullets">
+        <li>Acompanhamento via WhatsApp durante a semana</li>
+        <li>Plataforma de estudos pra revisão entre aulas</li>
+        <li>Material complementar gratuito</li>
+        <li>Opção de parcelar em <strong>até 12x no cartão</strong> — cabe direitinho no orçamento</li>
+      </ul>
+      <span class="objection-kicker">Mas olha só tudo que você vai receber 👇</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MÓDULO 5: CALCULADORA ============ -->
+<section class="calc-module" id="calculadora">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-eyebrow">A ferramenta central <span class="module-pill">Módulo 5</span></span>
+      <h2 class="display">Calculadora de Precificação</h2>
+      <p class="section-intro">Tua versão interativa da Calculadora do Teacher. Preenche os teus números e descobre em tempo real: tua hora-aula, teu pacote VIP e todos os planos prontos pra apresentar pro aluno.</p>
+    </div>
+
+    <div class="calc-tabs" role="tablist">
+      <button class="calc-tab active" data-tab="hora" role="tab"><span class="tab-num">1</span> Tua Hora-Aula</button>
+      <button class="calc-tab" data-tab="vip" role="tab"><span class="tab-num">2</span> Pacote VIP</button>
+      <button class="calc-tab" data-tab="planos" role="tab"><span class="tab-num">3</span> Tabela de Planos</button>
+    </div>
+
+    <!-- TAB 1: Hora-Aula -->
+    <div class="calc-panel active" data-panel="hora">
+      <div class="hour-layout">
+        <div class="calc-form">
+
+          <div class="calc-form-section">
+            <h4><span class="sec-num">1</span> O teu salário</h4>
+            <p class="desc">Quanto tu quer ganhar por mês, <strong>livre</strong> de custos.</p>
+            <div class="field">
+              <label for="salary">Salário desejado por mês</label>
+              <div class="field-input-wrap">
+                <span class="prefix">R$</span>
+                <input type="number" id="salary" value="5000" min="0" />
+              </div>
+            </div>
+          </div>
+
+          <div class="calc-form-section">
+            <h4><span class="sec-num">2</span> A tua agenda</h4>
+            <p class="desc">Quantas horas e dias tu pretende trabalhar — e quantas semanas de férias.</p>
+            <div class="field-row three">
+              <div class="field">
+                <label for="hoursDay">Horas/dia</label>
+                <input type="number" id="hoursDay" class="no-prefix" value="6" min="1" max="12" />
+              </div>
+              <div class="field">
+                <label for="daysWeek">Dias/semana</label>
+                <input type="number" id="daysWeek" class="no-prefix" value="5" min="1" max="7" />
+              </div>
+              <div class="field">
+                <label for="vacationWeeks">Semanas férias/ano</label>
+                <input type="number" id="vacationWeeks" class="no-prefix" value="6" min="0" max="20" />
+              </div>
+            </div>
+          </div>
+
+          <div class="calc-form-section">
+            <h4><span class="sec-num">3</span> Os teus custos fixos mensais</h4>
+            <p class="desc">Soma tudo que sai todo mês. Não precisa preencher os que não se aplicam.</p>
+            <div class="cost-grid" id="costGrid">
+              <div class="field"><label>Aluguel</label><div class="field-input-wrap"><span class="prefix">R$</span><input type="number" class="cost-input" value="0" min="0" /></div></div>
+              <div class="field"><label>Energia</label><div class="field-input-wrap"><span class="prefix">R$</span><input type="number" class="cost-input" value="0" min="0" /></div></div>
+              <div class="field"><label>Água</label><div class="field-input-wrap"><span class="prefix">R$</span><input type="number" class="cost-input" value="0" min="0" /></div></div>
+              <div class="field"><label>Gás</label><div class="field-input-wrap"><span class="prefix">R$</span><input type="number" class="cost-input" value="0" min="0" /></div></div>
+              <div class="field"><label>Transporte / Gasolina</label><div class="field-input-wrap"><span class="prefix">R$</span><input type="number" class="cost-input" value="0" min="0" /></div></div>
+              <div class="field"><label>Alimentação</label><div class="field-input-wrap"><span class="prefix">R$</span><input type="number" class="cost-input" value="0" min="0" /></div></div>
+              <div class="field"><label>Telefone e internet</label><div class="field-input-wrap"><span class="prefix">R$</span><input type="number" class="cost-input" value="0" min="0" /></div></div>
+              <div class="field"><label>Investimento em bolsa</label><div class="field-input-wrap"><span class="prefix">R$</span><input type="number" class="cost-input" value="0" min="0" /></div></div>
+              <div class="field"><label>Imposto MEI</label><div class="field-input-wrap"><span class="prefix">R$</span><input type="number" class="cost-input" value="0" min="0" /></div></div>
+              <div class="field"><label>Cartão de crédito</label><div class="field-input-wrap"><span class="prefix">R$</span><input type="number" class="cost-input" value="0" min="0" /></div></div>
+              <div class="field"><label>Investimento em CPD</label><div class="field-input-wrap"><span class="prefix">R$</span><input type="number" class="cost-input" value="0" min="0" /></div></div>
+              <div class="field"><label>Canva</label><div class="field-input-wrap"><span class="prefix">R$</span><input type="number" class="cost-input" value="0" min="0" /></div></div>
+              <div class="field"><label>Material WeHelpU</label><div class="field-input-wrap"><span class="prefix">R$</span><input type="number" class="cost-input" value="0" min="0" /></div></div>
+              <div class="field"><label>Tráfego pago</label><div class="field-input-wrap"><span class="prefix">R$</span><input type="number" class="cost-input" value="0" min="0" /></div></div>
+              <div class="field"><label>Condomínio</label><div class="field-input-wrap"><span class="prefix">R$</span><input type="number" class="cost-input" value="0" min="0" /></div></div>
+            </div>
+
+            <div id="customCosts"></div>
+            <button class="add-cost-btn" id="addCostBtn">+ Adicionar outro custo</button>
+          </div>
+        </div>
+
+        <aside class="result-panel">
+          <div class="result-label">Olha aí, Teacher 👇</div>
+          <div class="result-title">A tua hora-aula vale:</div>
+          <div class="result-value">R$ <span id="hourlyRate">138</span></div>
+          <div class="result-suffix">por aula · com +10% de imprevistos já incluso</div>
+
+          <div class="result-breakdown">
+            <div class="row"><span>Salário desejado</span><span>R$ <span id="b-salary">5.000</span></span></div>
+            <div class="row"><span>+ Custos fixos</span><span>R$ <span id="b-costs">0</span></span></div>
+            <div class="row"><span>Horas trabalhadas/mês</span><span><span id="b-hours">120</span>h</span></div>
+            <div class="row"><span>Ajuste de férias</span><span>+ <span id="b-vacation">8</span>%</span></div>
+          </div>
+
+          <p class="result-hint">💡 Esse valor cobre teu salário, teus custos e o período sem trabalhar nas férias. Já tem 10% de margem pra imprevistos.</p>
+        </aside>
+      </div>
+    </div>
+
+    <!-- TAB 2: Pacote VIP -->
+    <div class="calc-panel" data-panel="vip">
+      <div class="vip-layout">
+        <div class="vip-hero">
+          <div class="source">A tua hora-aula calculada na <strong>aba anterior</strong>:</div>
+          <div class="hour-show">R$ <span id="vip-hour">138</span> / aula</div>
+
+          <div class="calc-form-section" style="padding:0;border:none">
+            <h4 style="margin-bottom:14px"><span class="sec-num">VIP</span> Projeto fechado</h4>
+            <p class="desc">Pacote individual pra um aluno específico — define quantas horas/semana tu vai dedicar e quantas aulas no total.</p>
+
+            <div class="field-row">
+              <div class="field">
+                <label for="vipHoursWeek">Horas por semana</label>
+                <input type="number" id="vipHoursWeek" class="no-prefix" value="1" min="0.5" step="0.5" />
+              </div>
+              <div class="field">
+                <label for="vipClasses">Aulas no pacote</label>
+                <input type="number" id="vipClasses" class="no-prefix" value="20" min="1" />
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <aside class="result-panel tail">
+          <div class="result-label">Valor do pacote VIP</div>
+          <div class="result-title">Total do pacote:</div>
+          <div class="result-value">R$ <span id="vipTotal">2.760</span></div>
+          <div class="result-suffix">total fechado · divide em 6x ou 12x no cartão</div>
+
+          <div class="result-breakdown">
+            <div class="row"><span>Parcela em 6x</span><span>R$ <span id="vip6x">460</span></span></div>
+            <div class="row"><span>Parcela em 12x</span><span>R$ <span id="vip12x">230</span></span></div>
+            <div class="row"><span>Total de horas</span><span><span id="vipHoursTotal">20</span>h</span></div>
+          </div>
+
+          <p class="result-hint">💡 Apresenta SEMPRE o valor parcelado pro aluno. "R$ 460 por mês durante 6 meses" soa melhor que "R$ 2.760 total".</p>
+        </aside>
+      </div>
+    </div>
+
+    <!-- TAB 3: Tabela de Planos -->
+    <div class="calc-panel" data-panel="planos">
+      <div class="plans-intro">
+        <p style="font-size:1.05rem;color:var(--ink-soft);max-width:65ch">
+          Tabela completa dos planos a partir da <strong>tua hora-aula</strong>. Apresenta esses números pro teu aluno na hora do pitch — todos atualizam quando tu mexe nos dados da Tab 1.
+        </p>
+      </div>
+
+      <div class="plans-table-wrap">
+
+        <!-- Aluno particular -->
+        <div class="plans-section">
+          <h4>👤 Aluno particular</h4>
+          <p class="desc">Aulas individuais — o produto principal.</p>
+
+          <div class="plan-row head">
+            <div>Plano</div>
+            <div>Total semestre</div>
+            <div>Parcela (6x)</div>
+            <div>$ por hora</div>
+          </div>
+          <div class="plan-row" id="row-i1">
+            <div class="pname">Semestre · 1x/semana <small>20 aulas</small></div>
+            <div class="ptotal">R$ <span class="total"></span></div>
+            <div class="pmonthly">R$ <span class="monthly"></span></div>
+            <div class="phour">R$ <span class="hour"></span>/h</div>
+          </div>
+          <div class="plan-row" id="row-i2">
+            <div class="pname">Semestre · 2x/semana <small>40 aulas</small></div>
+            <div class="ptotal">R$ <span class="total"></span></div>
+            <div class="pmonthly">R$ <span class="monthly"></span></div>
+            <div class="phour">R$ <span class="hour"></span>/h</div>
+          </div>
+          <div class="plan-row" id="row-i3">
+            <div class="pname">Semestre · 3x/semana <small>60 aulas</small></div>
+            <div class="ptotal">R$ <span class="total"></span></div>
+            <div class="pmonthly">R$ <span class="monthly"></span></div>
+            <div class="phour">R$ <span class="hour"></span>/h</div>
+          </div>
+
+          <div class="plan-row head" style="margin-top:14px">
+            <div>Plano anual</div>
+            <div>Total ano</div>
+            <div>Parcela (12x)</div>
+            <div>$ por hora</div>
+          </div>
+          <div class="plan-row" id="row-ia1">
+            <div class="pname">Ano · 1x/semana <small>40 aulas</small></div>
+            <div class="ptotal">R$ <span class="total"></span></div>
+            <div class="pmonthly">R$ <span class="monthly"></span></div>
+            <div class="phour">R$ <span class="hour"></span>/h</div>
+          </div>
+          <div class="plan-row" id="row-ia2">
+            <div class="pname">Ano · 2x/semana <small>80 aulas</small></div>
+            <div class="ptotal">R$ <span class="total"></span></div>
+            <div class="pmonthly">R$ <span class="monthly"></span></div>
+            <div class="phour">R$ <span class="hour"></span>/h</div>
+          </div>
+        </div>
+
+        <!-- Dupla -->
+        <div class="plans-section">
+          <h4>👥 Aulas em dupla</h4>
+          <p class="desc">Hora-aula com <strong>~37% de desconto</strong> por aluno — mas tu recebe <strong>mais</strong> no total. Cada aluno paga menos, tu fatura mais por hora dada.</p>
+
+          <div class="plan-row head">
+            <div>Plano</div>
+            <div>Por aluno (semestre)</div>
+            <div>Parcela (6x)</div>
+            <div>Total tu recebe</div>
+          </div>
+          <div class="plan-row" id="row-d1">
+            <div class="pname">Dupla · 1x/semana <small>20 aulas</small></div>
+            <div class="ptotal">R$ <span class="total"></span></div>
+            <div class="pmonthly">R$ <span class="monthly"></span></div>
+            <div class="phour">R$ <span class="hour"></span></div>
+          </div>
+          <div class="plan-row" id="row-d2">
+            <div class="pname">Dupla · 2x/semana <small>40 aulas</small></div>
+            <div class="ptotal">R$ <span class="total"></span></div>
+            <div class="pmonthly">R$ <span class="monthly"></span></div>
+            <div class="phour">R$ <span class="hour"></span></div>
+          </div>
+
+          <div class="group-note">
+            <span class="icon">$</span>
+            <span>Em dupla, tu acaba ganhando mais por hora trabalhada (a soma dos dois alunos é maior que uma aula individual). <strong>Use isso a teu favor</strong>: ofereça o desconto, ganhe escala.</span>
+          </div>
+        </div>
+
+        <!-- Grupos -->
+        <div class="plans-section group">
+          <h4>👨‍👩‍👧‍👦 Trios e grupos</h4>
+          <p class="desc">Hora-aula com <strong>50% de desconto</strong> por aluno. Quanto maior o grupo, mais tu fatura por hora trabalhada.</p>
+
+          <div class="plan-row head">
+            <div>Plano</div>
+            <div>Por aluno (semestre)</div>
+            <div>3 alunos · total</div>
+            <div>5 alunos · total</div>
+            <div>6 alunos · total</div>
+          </div>
+          <div class="plan-row" id="row-g1">
+            <div class="pname">Grupo · 1x/semana <small>20 aulas</small></div>
+            <div class="ptotal">R$ <span class="total"></span></div>
+            <div class="pmonthly">R$ <span class="t3"></span></div>
+            <div class="phour">R$ <span class="t5"></span></div>
+            <div class="phour">R$ <span class="t6"></span></div>
+          </div>
+          <div class="plan-row" id="row-g2">
+            <div class="pname">Grupo · 2x/semana <small>40 aulas</small></div>
+            <div class="ptotal">R$ <span class="total"></span></div>
+            <div class="pmonthly">R$ <span class="t3"></span></div>
+            <div class="phour">R$ <span class="t5"></span></div>
+            <div class="phour">R$ <span class="t6"></span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ============ MÓDULO 6: CALENDÁRIO ============ -->
+<section class="calendar-module" id="calendario">
+  <div class="container">
+    <div class="section-header center">
+      <span class="section-eyebrow">Tua agenda do ano <span class="module-pill">Módulo 6</span></span>
+      <h2 class="display">Calendário acadêmico 2026</h2>
+      <p class="section-intro" style="margin-left:auto;margin-right:auto">Visualize o ano inteiro com feriados nacionais marcados. Use pra planejar tuas semanas de aula, recesso e cobrança dos semestres.</p>
+    </div>
+
+    <div class="calendar-grid" id="calendarGrid">
+      <!-- Calendar months are rendered by JS -->
+    </div>
+
+    <div class="cal-legend">
+      <span><span class="swatch weekday"></span> Dia útil</span>
+      <span><span class="swatch weekend"></span> Fim de semana</span>
+      <span><span class="swatch holiday"></span> Feriado nacional</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MÓDULO 7: DOWNLOADS ============ -->
+<section class="downloads" id="downloads">
+  <div class="container">
+    <div class="section-header center">
+      <span class="section-eyebrow">Material complementar <span class="module-pill">Módulo 7</span></span>
+      <h2 class="display">Arquivos pra baixar</h2>
+      <p class="section-intro" style="margin-left:auto;margin-right:auto">As versões originais — pra imprimir, editar no Excel ou usar offline.</p>
+    </div>
+
+    <div class="dl-grid">
+      <div class="dl-card xlsx">
+        <div class="dl-icon">XLS</div>
+        <div class="dl-text">
+          <h4>Calculadora do Teacher</h4>
+          <p>Planilha original em Excel — hora aula, pacote VIP, planos e calendários</p>
+        </div>
+        <a href="calculadora-do-teacher.xlsx" class="dl-btn" download>Baixar →</a>
+      </div>
+
+      <div class="dl-card pdf">
+        <div class="dl-icon">PDF</div>
+        <div class="dl-text">
+          <h4>Roteiro de Vendas</h4>
+          <p>O roteiro completo do método — em PDF pra imprimir ou consultar</p>
+        </div>
+        <a href="roteiro-de-vendas.pdf" class="dl-btn" download>Baixar →</a>
+      </div>
+
+      <div class="dl-card pdf">
+        <div class="dl-icon">PDF</div>
+        <div class="dl-text">
+          <h4>Speaking Assessment</h4>
+          <p>Infográfico das perguntas por nível (A1 a B2) — printa e leva pra aula teste</p>
+        </div>
+        <a href="speaking-assessment.pdf" class="dl-btn" download>Baixar →</a>
+      </div>
+
+      <div class="dl-card pdf">
+        <div class="dl-icon">PDF</div>
+        <div class="dl-text">
+          <h4>Needs Analysis</h4>
+          <p>Formulário pronto pra preencher com a aluna durante a aula teste</p>
+        </div>
+        <a href="needs-analysis.pdf" class="dl-btn" download>Baixar →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <div class="brand-mark">W</div>
+    <div><strong style="color:var(--cream)">WeHelpU Teacher</strong> · @wehelputeacher</div>
+    <div style="margin-top:8px;font-size:.82rem">Método criado por Cris Pellin &amp; Dani Dalzochio · © 2026 · Todos os direitos reservados</div>
+  </div>
+</footer>
+
+<script>
+// ====================================================================
+// COPY MESSAGES (WhatsApp script)
+// ====================================================================
+document.querySelectorAll('.chat-bubble[data-copy]').forEach(bubble => {
+  const btn = bubble.querySelector('.copy-btn');
+  if (!btn) return;
+  btn.addEventListener('click', async (e) => {
+    e.stopPropagation();
+    try {
+      await navigator.clipboard.writeText(bubble.dataset.copy);
+      btn.textContent = '✓ Copiado';
+      btn.classList.add('copied');
+      setTimeout(() => {
+        btn.textContent = 'Copiar';
+        btn.classList.remove('copied');
+      }, 1800);
+    } catch(err) {
+      btn.textContent = 'Erro';
+    }
+  });
+});
+
+// ====================================================================
+// CALCULATOR
+// ====================================================================
+const fmt = (n) => {
+  if (!isFinite(n) || isNaN(n)) return '0';
+  return Math.round(n).toLocaleString('pt-BR');
+};
+const fmt2 = (n) => {
+  if (!isFinite(n) || isNaN(n)) return '0';
+  return n.toLocaleString('pt-BR', { maximumFractionDigits: 0 });
+};
+
+// Tabs
+document.querySelectorAll('.calc-tab').forEach(tab => {
+  tab.addEventListener('click', () => {
+    document.querySelectorAll('.calc-tab').forEach(t => t.classList.remove('active'));
+    document.querySelectorAll('.calc-panel').forEach(p => p.classList.remove('active'));
+    tab.classList.add('active');
+    document.querySelector(`.calc-panel[data-panel="${tab.dataset.tab}"]`).classList.add('active');
+  });
+});
+
+// Custom costs add/remove
+const customCostsWrap = document.getElementById('customCosts');
+document.getElementById('addCostBtn').addEventListener('click', () => {
+  const row = document.createElement('div');
+  row.className = 'cost-custom-row';
+  row.innerHTML = `
+    <div class="field" style="margin-bottom:0">
+      <input type="text" class="no-prefix" placeholder="Nome do custo" style="padding-left:14px" />
+    </div>
+    <div class="field" style="margin-bottom:0">
+      <div class="field-input-wrap">
+        <span class="prefix">R$</span>
+        <input type="number" class="cost-input" value="0" min="0" />
+      </div>
+    </div>
+    <button class="remove-btn" title="Remover">×</button>
+  `;
+  customCostsWrap.appendChild(row);
+  const newInput = row.querySelector('.cost-input');
+  newInput.addEventListener('input', recalc);
+  row.querySelector('.remove-btn').addEventListener('click', () => {
+    row.remove();
+    recalc();
+  });
+  recalc();
+});
+
+function recalc() {
+  const salary = parseFloat(document.getElementById('salary').value) || 0;
+  const hd = Math.max(1, parseFloat(document.getElementById('hoursDay').value) || 0);
+  const dw = Math.max(1, parseFloat(document.getElementById('daysWeek').value) || 0);
+  const vac = Math.max(0, parseFloat(document.getElementById('vacationWeeks').value) || 0);
+
+  // Sum costs
+  let totalCosts = 0;
+  document.querySelectorAll('.cost-input').forEach(i => {
+    totalCosts += parseFloat(i.value) || 0;
+  });
+
+  // Formula from spreadsheet:
+  // = (((salary + costs) / (hd*dw*4)) + ((salary/4 * vac) / ((hd*dw*48) - (vac*dw*hd)))) * 1.10
+  const base = (salary + totalCosts) / (hd * dw * 4);
+  const vacationAdjDenom = (hd * dw * 48) - (vac * dw * hd);
+  const vacationAdj = vacationAdjDenom > 0 ? (salary / 4 * vac) / vacationAdjDenom : 0;
+  const hourly = (base + vacationAdj) * 1.10;
+
+  // Update result panel
+  document.getElementById('hourlyRate').textContent = fmt(hourly);
+  document.getElementById('b-salary').textContent = fmt(salary);
+  document.getElementById('b-costs').textContent = fmt(totalCosts);
+  document.getElementById('b-hours').textContent = fmt(hd * dw * 4);
+  const vacPercent = base > 0 ? (vacationAdj / base * 100) : 0;
+  document.getElementById('b-vacation').textContent = fmt(vacPercent);
+
+  // Update VIP tab
+  document.getElementById('vip-hour').textContent = fmt(hourly);
+  recalcVip(hourly);
+
+  // Update Plans tab
+  recalcPlans(hourly);
+}
+
+function recalcVip(hourly) {
+  const hw = parseFloat(document.getElementById('vipHoursWeek').value) || 0;
+  const cl = parseFloat(document.getElementById('vipClasses').value) || 0;
+  const total = hourly * hw * cl;
+  document.getElementById('vipTotal').textContent = fmt(total);
+  document.getElementById('vip6x').textContent = fmt(total / 6);
+  document.getElementById('vip12x').textContent = fmt(total / 12);
+  document.getElementById('vipHoursTotal').textContent = fmt(hw * cl);
+}
+
+function recalcPlans(hourly) {
+  // Individual - semester
+  // 1x/sem: full price, 20 classes, 6x
+  setRow('row-i1', hourly, 20, 6);
+  setRow('row-i2', hourly * 0.95, 40, 6);
+  setRow('row-i3', hourly * 0.95, 60, 6);
+  // Individual - year
+  setRow('row-ia1', hourly * 0.95, 40, 12);
+  setRow('row-ia2', hourly * 0.95, 80, 12);
+
+  // Dupla — ~62.5% of individual hourly (per spreadsheet: 75/120)
+  const duplaH = hourly * 0.625;
+  setDuplaRow('row-d1', duplaH, 20, 6);
+  setDuplaRow('row-d2', duplaH, 40, 6);
+
+  // Grupos — 50% of individual hourly (per spreadsheet: 60/120)
+  const groupH = hourly * 0.5;
+  setGroupRow('row-g1', groupH, 20, 6);
+  setGroupRow('row-g2', groupH, 40, 6);
+}
+
+function setRow(id, hour, classes, parcelas) {
+  const row = document.getElementById(id);
+  if (!row) return;
+  const total = hour * classes;
+  row.querySelector('.total').textContent = fmt(total);
+  row.querySelector('.monthly').textContent = fmt(total / parcelas);
+  row.querySelector('.hour').textContent = fmt(hour);
+}
+
+function setDuplaRow(id, hour, classes, parcelas) {
+  const row = document.getElementById(id);
+  if (!row) return;
+  const perStudent = hour * classes;
+  row.querySelector('.total').textContent = fmt(perStudent);
+  row.querySelector('.monthly').textContent = fmt(perStudent / parcelas);
+  row.querySelector('.hour').textContent = fmt(perStudent * 2);
+}
+
+function setGroupRow(id, hour, classes, parcelas) {
+  const row = document.getElementById(id);
+  if (!row) return;
+  const perStudent = hour * classes;
+  row.querySelector('.total').textContent = fmt(perStudent);
+  row.querySelector('.t3').textContent = fmt(perStudent * 3);
+  row.querySelector('.t5').textContent = fmt(perStudent * 5);
+  row.querySelector('.t6').textContent = fmt(perStudent * 6);
+}
+
+// Bind all inputs
+['salary','hoursDay','daysWeek','vacationWeeks','vipHoursWeek','vipClasses'].forEach(id => {
+  document.getElementById(id).addEventListener('input', recalc);
+});
+document.querySelectorAll('.cost-input').forEach(i => i.addEventListener('input', recalc));
+
+// Initial run
+recalc();
+
+// ====================================================================
+// CALENDAR 2026
+// ====================================================================
+const MONTHS_PT = ['Janeiro','Fevereiro','Março','Abril','Maio','Junho','Julho','Agosto','Setembro','Outubro','Novembro','Dezembro'];
+const DOW_PT = ['D','S','T','Q','Q','S','S'];
+
+// Brazilian national holidays 2026
+const HOLIDAYS_2026 = new Set([
+  '2026-01-01', // Confraternização
+  '2026-02-16', // Carnaval seg
+  '2026-02-17', // Carnaval ter
+  '2026-04-03', // Sexta Santa
+  '2026-04-21', // Tiradentes
+  '2026-05-01', // Trabalho
+  '2026-06-04', // Corpus Christi
+  '2026-09-07', // Independência
+  '2026-10-12', // Padroeira
+  '2026-11-02', // Finados
+  '2026-11-15', // República
+  '2026-12-25', // Natal
+]);
+
+function renderCalendar() {
+  const grid = document.getElementById('calendarGrid');
+  if (!grid) return;
+  for (let m = 0; m < 12; m++) {
+    const div = document.createElement('div');
+    div.className = 'cal-month';
+    let html = `<h5>${MONTHS_PT[m]}</h5><div class="cal-grid">`;
+    DOW_PT.forEach(d => html += `<div class="dow">${d}</div>`);
+
+    const firstDay = new Date(2026, m, 1).getDay(); // 0=Sun
+    const daysInMonth = new Date(2026, m + 1, 0).getDate();
+
+    for (let i = 0; i < firstDay; i++) html += `<div class="day empty"></div>`;
+    for (let d = 1; d <= daysInMonth; d++) {
+      const date = new Date(2026, m, d);
+      const dow = date.getDay();
+      const iso = `2026-${String(m+1).padStart(2,'0')}-${String(d).padStart(2,'0')}`;
+      let cls = 'day';
+      if (dow === 0 || dow === 6) cls += ' weekend';
+      if (HOLIDAYS_2026.has(iso)) cls += ' holiday';
+      html += `<div class="${cls}">${d}</div>`;
+    }
+    html += `</div>`;
+    div.innerHTML = html;
+    grid.appendChild(div);
+  }
+}
+renderCalendar();
+
+// Smooth scroll
+document.querySelectorAll('a[href^="#"]').forEach(a => {
+  a.addEventListener('click', (e) => {
+    const href = a.getAttribute('href');
+    if (href === '#' || href.length < 2) return;
+    const target = document.querySelector(href);
+    if (target) {
+      e.preventDefault();
+      target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  });
+});
+</script>
+</body>
+</html>
